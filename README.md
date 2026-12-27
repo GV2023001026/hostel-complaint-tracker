@@ -67,7 +67,7 @@ The GET endpoint also supports filtering by status and category.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/GV2023001026/hostel-complaint-tracker.git
 cd complaint-tracker
 ```
 
