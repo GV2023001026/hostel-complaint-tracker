@@ -68,7 +68,7 @@ The GET endpoint also supports filtering by status and category.
 
 ```bash
 git clone https://github.com/GV2023001026/hostel-complaint-tracker.git
-cd complaint-tracker
+cd hostel-complaint-tracker
 ```
 
 ### 2. Configure the backend
